@@ -8,11 +8,11 @@
 
 | Assistant  | Role  |  
 |---|---|
-| Adrià Casals          | Development team  |    
-| David Sarrat          | Development team  |    
-| Gerard Donaire        | Development team  |    
-| Joan Pau Castells     | Development team  |    
-| Roger Truchero        | Scrum Master & Development team  | 
+| Adrià Casals          |  Developer  |    
+| David Sarrat          |  Developer  |    
+| Gerard Donaire        |  Developer  |    
+| Joan Pau Castells     |  Developer  |    
+| Roger Truchero        |  Scrum Master & Developer  | 
 
 ## Problems/Difficulties
 
