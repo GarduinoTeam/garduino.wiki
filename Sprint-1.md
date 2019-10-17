@@ -14,15 +14,6 @@
 | Joan Pau Castells     |  Developer  |    
 | Roger Truchero        |  Scrum Master & Developer  | 
 
-## Problems/Difficulties
-
-
-
-| Problem  | Task  | Owner | Description |
-|---|---|---|---|
-| _P1_ | _Login Task_ | _Assistant1_ | _There is imposible to retrieve data from the backend_|
-
-
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
