@@ -26,8 +26,12 @@
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| D | Revise backend login api service | _Assistant2_ | DD-10-2019|
-| D | Revise backend login api service | _Assistant2_ | DD-10-2019|
+| I | Machine learning plague detection analize | Roger Truchero && David Sarrat | 16-10-2019|
+| T | Requirements | David Sarrat | 16-10-2019|
+| T | Paper mockup | Gerard Donaire && Adrià Casals | 16-10-2019|
+| T | JBoss Configuration | Joan Pau Castells | 16-10-2019|
+| D | Data model | Joan Pau Castells && Roger Truchero | 16-10-2019|
+
 
 T: Task
 D: Decision
