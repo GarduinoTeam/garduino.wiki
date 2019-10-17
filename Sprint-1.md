@@ -4,7 +4,7 @@
 // Include image with all tasks
 
 # Daily meeting
-# Daily Meeting: 16-10-2019
+# Daily Meeting: 14-10-2019
 
 | Assistant  | Role  |  
 |---|---|
@@ -13,6 +13,20 @@
 | Gerard Donaire        |  Developer  |    
 | Joan Pau Castells     |  Developer  |    
 | Roger Truchero        |  Scrum Master & Developer  | 
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Requirements | Roger Truchero && David Sarrat && Gerard Donaire && Adrià Casals && Joan Pau Castells | 16-10-2019|
+
+# Daily Meeting: 15-10-2019
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Requirements | Roger Truchero && David Sarrat && Gerard Donaire && Adrià Casals && Joan Pau Castells | 16-10-2019|
+
+# Daily Meeting: 16-10-2019
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
