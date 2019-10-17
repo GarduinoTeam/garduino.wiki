@@ -26,7 +26,8 @@
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| D | Revise backend login api service | _Assistant2_ | 10-10-2018|
+| D | Revise backend login api service | _Assistant2_ | DD-10-2019|
+| D | Revise backend login api service | _Assistant2_ | DD-10-2019|
 
 T: Task
 D: Decision
