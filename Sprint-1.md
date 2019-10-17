@@ -4,13 +4,15 @@
 // Include image with all tasks
 
 # Daily meeting
-# Daily Meeting: DD-MM-YYYY
+# Daily Meeting: 16-10-2019
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Adrià Casals    | Development team  |    
+| David Sarrat    | Development team  |    
+| Gerard Donaire  | Development team  |    
+| Joan Pau        | Development team  |    
+| Roger Truchero  | Scrum Master & Development team  | 
 
 ## Problems/Difficulties
 
