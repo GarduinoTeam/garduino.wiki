@@ -39,6 +39,14 @@
 | T | JBoss Configuration | Joan Pau Castells | 16-10-2019|
 | D | Data model | Joan Pau Castells && Roger Truchero | 21-10-2019|
 
+# Daily Meeting: 21-10-2019
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| I | Machine learning plague detection analize | Roger Truchero && David Sarrat | 21-10-2019|
+| T | Paper mockup | Gerard Donaire && Adrià Casals | 22-10-2019|
+| D | Data model | Joan Pau Castells && Roger Truchero | 21-10-2019|
 
 T: Task
 D: Decision
