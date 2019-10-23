@@ -48,6 +48,16 @@
 | T | Paper mockup | Gerard Donaire && Adrià Casals | 22-10-2019|
 | D | Data model | Joan Pau Castells && Roger Truchero | 21-10-2019|
 
+# Daily Meeting: 22-10-2019
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+|  |  | Roger Truchero && David Sarrat | 22-10-2019|
+|  |  | Gerard Donaire && Adrià Casals | 22-10-2019|
+|  |  | Joan Pau Castells && Roger Truchero | 22-10-2019|
+
+
 T: Task
 D: Decision
 I: Information
