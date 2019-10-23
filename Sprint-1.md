@@ -68,7 +68,7 @@
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Mock-up with invision | Roger Truchero & David Sarrat | 23-10-2019 |
-| T | Android app design | Gerard Donaire | 23-10-2019 |
+| T | Android app design | Gerard Donaire & Adrià Casals | 23-10-2019 |
 | T | Database model design | Joan Pau Castells | 23-10-2019 |
 
 
