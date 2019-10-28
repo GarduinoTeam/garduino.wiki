@@ -71,6 +71,13 @@
 | T | Android app design | Gerard Donaire & Adrià Casals | 23-10-2019 |
 | T | Database model design | Joan Pau Castells | 23-10-2019 |
 
+# Daily Meeting: 28-10-2019
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Use cases | Roger Truchero & Joan Pau Castells & David Sarrat | 28-10-2019 |
+| T | Android app design | Gerard Donaire & Adrià Casals | 28-10-2019 |
 
 T: Task
 D: Decision
