@@ -1,7 +1,6 @@
 # Sprint planning
 * Planning Methodology:
 * First sprint tasks:
-// Include image with all tasks
 ![](https://github.com/GarduinoTeam/Garduino/blob/master/Documentation/figures/backlog.png)
 # Daily meeting
 
@@ -78,6 +77,17 @@
 |---|---|---|---|
 | T | Use cases | Roger Truchero & Joan Pau Castells & David Sarrat | 28-10-2019 |
 | T | Android app design | Gerard Donaire & Adrià Casals | 28-10-2019 |
+
+# Daily Meeting: 29-10-2019
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | System documentation | Roger Truchero & Adrià Casals | 29-10-2019 |
+| T | Android screen navigation | Gerard Donaire | 29-10-2019 |
+| T | Android app design | Gerard Donaire | 29-10-2019 |
+| T | Database documentation | Joan Pau Castells | 29-10-2019 |
+| T | Economic viability | David Sarrat & Joan Pau Castells | 29-10-2019 |
 
 T: Task
 D: Decision
