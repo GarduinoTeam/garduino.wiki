@@ -2,7 +2,7 @@
 * Planning Methodology:
 * First sprint tasks:
 // Include image with all tasks
-
+![](file:///home/rochi/Escritorio/1rMEI/ProjectEnterprise1/Garduino/Documentation/figures/backlog.png)
 # Daily meeting
 
 # Daily Meeting: 14-10-2019
