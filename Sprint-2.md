@@ -2,7 +2,7 @@
 * Planning Methodology:
 * Second Sprint Tasks:
 
-**# DAILY MEETINGS**
+# DAILY MEETINGS
 
 # Daily Meeting: 04-11-2019
 
