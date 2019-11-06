@@ -10,15 +10,15 @@
 |---|---|
 | Adrià Casals          |  Developer  |    
 | David Sarrat          |  Developer  |    
-| Gerard Donaire        |  Developer && Scrum Master  |    
+| Gerard Donaire        |  Developer & Scrum Master  |    
 | Joan Pau Castells     |  Developer  |    
 | Roger Truchero        |  Developer  | 
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | Android Learning Fragments|  Gerard Donaire && Adrià Casals | 05-11-19 |
-| I | Webservice Technology Analyze |  Roger Truchero && David Sarrat && Joan Pau Castells | 07-11-19 |
+| T | Android Learning Fragments|  Gerard Donaire & Adrià Casals | 05-11-19 |
+| I | Webservice Technology Analyze |  Roger Truchero & David Sarrat & Joan Pau Castells | 07-11-19 |
 
 
 
@@ -27,8 +27,8 @@
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | Android Learning Dialogs | Gerard Donaire && Adrià Casals | 07-11-19 |
-| I | Webservice Technology Analyze |  Roger Truchero && David Sarrat && Joan Pau Castells | 07-11-19 |
+| T | Android Learning Dialogs | Gerard Donaire & Adrià Casals | 07-11-19 |
+| I | Webservice Technology Analyze |  Roger Truchero & David Sarrat & Joan Pau Castells | 07-11-19 |
 
 
 
@@ -37,8 +37,8 @@
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | Android Learning Dialogs | Gerard Donaire && Adrià Casals | 07-11-19 |
-| I | Webservice Technology Analyze |  Roger Truchero && David Sarrat && Joan Pau Castells | 07-11-19 |
+| T | Android Learning Dialogs | Gerard Donaire & Adrià Casals | 07-11-19 |
+| I | Webservice Technology Analyze |  Roger Truchero & David Sarrat & Joan Pau Castells | 07-11-19 |
 
 T: Task
 D: Decision
