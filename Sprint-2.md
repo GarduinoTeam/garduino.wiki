@@ -17,8 +17,8 @@
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | Android Learning Fragments|  Gerard Donaire && Adrià Casals | 05-11-2019 |
-| I | Webservice Technology Analyze |  Roger Truchero && David Sarrat && Joan Pau Castells| 07-11-2019 |
+| T | Android Learning Fragments|  Gerard Donaire && Adrià Casals | 05 - 11 - 2019 |
+| I | Webservice Technology Analyze |  Roger Truchero && David Sarrat && Joan Pau Castells | 07-11-2019 |
 
 
 
@@ -28,7 +28,7 @@
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Android Learning Dialogs | Gerard Donaire && Adrià Casals | 07-11-2019 |
-| I | Webservice Technology Analyze |  Roger Truchero && David Sarrat && Joan Pau Castells| 07-11-2019 |
+| I | Webservice Technology Analyze |  Roger Truchero && David Sarrat && Joan Pau Castells | 07-11-2019 |
 
 
 
@@ -38,7 +38,7 @@
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Android Learning Dialogs | Gerard Donaire && Adrià Casals | 07-11-2019 |
-| I | Webservice Technology Analyze |  Roger Truchero && David Sarrat && Joan Pau Castells| 07-11-2019 |
+| I | Webservice Technology Analyze |  Roger Truchero && David Sarrat && Joan Pau Castells | 07-11-2019 |
 
 T: Task
 D: Decision
