@@ -109,6 +109,12 @@ I: Information
 
 ![BurndownSprint1](https://github.com/GarduinoTeam/Garduino/blob/master/Documentation/figures/BurndownSprint1.PNG)
 
+## Brun-up (Velocity) Graph
+
+![VelocityTrackingSprint1](https://github.com/GarduinoTeam/Garduino/blob/master/Documentation/figures/VelocityTrackingSprint1.PNG)
+
+We had some troubles in order to create milestone on Zenhub, for that reason we finally closed the tasks the same day, but we did it before. As a result of this fact, we obtain that graphs results.
+
 # Sprint Retrospective Title (06-11-2019)
 
 | Assistant  | Role  |  
