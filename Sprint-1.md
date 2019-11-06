@@ -2,7 +2,7 @@
 * Planning Methodology:
 * First sprint tasks:
 ![](https://github.com/GarduinoTeam/Garduino/blob/master/Documentation/figures/backlog.png)
-# Daily meeting
+# Daily meetings
 
 # Daily Meeting: 14-10-2019
 
@@ -92,3 +92,55 @@
 T: Task
 D: Decision
 I: Information
+
+
+# Sprint Review Title (06-11-2019)
+
+## Work Scheduled/Performed
+
+| Action  | Brief Description  | Completed  
+|---|---|---|
+| System application analysis  | Definition of the system architecture and functionalities | [Yes] |
+| Android screens development |  Implementation of all screens of the application |  [No] |
+| Android learning |  Learn android to develop the application |  [No] |
+| Change the app language | Add multi language to the application |  [yes] |
+
+## Burn-down Graph
+
+![BurndownSprint1](https://github.com/GarduinoTeam/Garduino/blob/master/Documentation/figures/BurndownSprint1.PNG)
+
+# Sprint Retrospective Title (06-11-2019)
+
+| Assistant  | Role  |  
+|---|---|
+| Adrià Casals          |  Developer  |    
+| David Sarrat          |  Developer  |    
+| Gerard Donaire        |  Developer  |    
+| Joan Pau Castells     |  Developer  |    
+| Roger Truchero        |  Scrum Master & Developer  | 
+
+## Retrospective Overview 
+
+| Team Member  | Issue Found  |  
+|---|---|
+| XXXXX  | Description of the identified issue in the team/management/development  |   
+| XXXXX |  Description of the identified issue in the team/management/development |  
+| XXXXX |  Description of the identified issue in the team/management/development |
+
+## Restrospective Actions
+
+| Action  | Description |  
+|---|---|
+| Action 1  | Description of the action to overcome the identified issues  |   
+| Action 2 |  Description of the action to overcome the identified issues  |  
+| Action 3 |  Description of the action to overcome the identified issues  |
+
+## Next Sprint Team Organization
+
+| Assistant  | Role  |  
+|---|---|
+| Adrià Casals          |  Developer  |    
+| David Sarrat          |  Developer  |    
+| Roger Truchero        |  Developer  |    
+| Joan Pau Castells     |  Developer  |    
+| Gerard Donaire        |  Scrum Master & Developer  | 
