@@ -1,6 +1,7 @@
 # Sprint planning
 * Planning Methodology:
 * Second Sprint Tasks:
+![](https://github.com/Garduino/tree/master/Documentation/figures/sprint2.png)
 
 # Daily Meetings
 
