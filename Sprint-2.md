@@ -18,8 +18,8 @@
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | Android Learning Fragments|  Gerard Donaire & Adrià Casals | 05-11-19 |
-| I | Webservice Technology Analyze |  Roger Truchero & David Sarrat & Joan Pau Castells | 07-11-19 |
+| T | Android Learning Fragments| Gerard Donaire & Adrià Casals | 05-11-19 |
+| I | Webservice Technology Analyze | Roger Truchero & David Sarrat & Joan Pau Castells | 07-11-19 |
 
 
 
@@ -29,31 +29,37 @@
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Android Learning Dialogs | Gerard Donaire & Adrià Casals | 07-11-19 |
-| I | Webservice Technology Analyze |  Roger Truchero & David Sarrat & Joan Pau Castells | 07-11-19 |
+| T | Webservice Implementation | Roger Truchero & Joan Pau Castells | 07-11-19 |
 
 # Daily Meeting: 10-11-2019
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | Android Learning Dialogs | Gerard Donaire & Adrià Casals | 07-11-19 |
-| I | Webservice Technology Analyze |  Roger Truchero & David Sarrat & Joan Pau Castells | 07-11-19 |
+| T | Technical Document | Gerard Donaire & David Sarrat | 18-11-19 |
+| T | Webservice Implementation & Database | Roger Truchero & Joan Pau Castells | 17-11-19 |
+| T | Frontend Implementation |  Adrià Casals | 19-11-19 |
+
 
 # Daily Meeting: 11-11-2019
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | Android Learning Dialogs | Gerard Donaire & Adrià Casals | 07-11-19 |
-| I | Webservice Technology Analyze |  Roger Truchero & David Sarrat & Joan Pau Castells | 07-11-19 |
+| T | Technical Document | Gerard Donaire & David Sarrat | 18-11-19 |
+| T | Webservice Implementation & Database |  Roger Truchero & Joan Pau Castells | 17-11-19 |
+| T | Frontend Implementation |  Adrià Casals | 19-11-19 |
 
-# Daily Meeting: 10-11-2019
+
+# Daily Meeting: 12-11-2019
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | Android Learning Dialogs | Gerard Donaire & Adrià Casals | 07-11-19 |
-| I | Webservice Technology Analyze |  Roger Truchero & David Sarrat & Joan Pau Castells | 07-11-19 |
+| T | Technical Document | Gerard Donaire & David Sarrat | 18-11-19 |
+| T | Webservice & Database Implementation  | Roger Truchero & Joan Pau Castells | 17-11-19 |
+| T | Frontend Implementation |  Adrià Casals | 19-11-19 |
+
 
 T: Task
 D: Decision
