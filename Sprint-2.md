@@ -31,9 +31,23 @@
 | T | Android Learning Dialogs | Gerard Donaire & Adrià Casals | 07-11-19 |
 | I | Webservice Technology Analyze |  Roger Truchero & David Sarrat & Joan Pau Castells | 07-11-19 |
 
+# Daily Meeting: 10-11-2019
 
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Android Learning Dialogs | Gerard Donaire & Adrià Casals | 07-11-19 |
+| I | Webservice Technology Analyze |  Roger Truchero & David Sarrat & Joan Pau Castells | 07-11-19 |
 
-# Daily Meeting: 06-11-2019
+# Daily Meeting: 11-11-2019
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Android Learning Dialogs | Gerard Donaire & Adrià Casals | 07-11-19 |
+| I | Webservice Technology Analyze |  Roger Truchero & David Sarrat & Joan Pau Castells | 07-11-19 |
+
+# Daily Meeting: 10-11-2019
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
