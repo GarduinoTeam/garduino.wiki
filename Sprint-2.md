@@ -47,6 +47,7 @@
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Technical Document: : Requirements - Product backlog – Sprint backlog | Gerard Donaire & David Sarrat | 18-11-19 |
+| T | Pop Ups Android App | Gerard Donaire | 18-11-19 |
 | T | Webservice Implementation & Database |  Roger Truchero & Joan Pau Castells | 23-11-19 |
 | T | Frontend Implementation |  Adrià Casals | 23-11-19 |
 
@@ -57,6 +58,7 @@
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Technical Document: Requirements - Product backlog – Sprint backlog | Gerard Donaire & David Sarrat | 18-11-19 |
+| T | Pop Ups Android App | Gerard Donaire | 18-11-19 |
 | T | Webservice & Database Implementation  | Roger Truchero & Joan Pau Castells | 23-11-19 |
 | T | Frontend Implementation |  Adrià Casals | 23-11-19 |
 
