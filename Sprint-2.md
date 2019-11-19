@@ -71,6 +71,14 @@
 | T | Webservice & Database Implementation  | Roger Truchero & Joan Pau Castells | 23-11-19 |
 | T | Frontend Implementation |  Adrià Casals | 23-11-19 |
 
+# Daily Meeting: 19-11-2019
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Technical Document: Main use cases & database model | Gerard Donaire & David Sarrat | 20-11-19 |
+| T | Webservice & Database Implementation  | Roger Truchero & Joan Pau Castells | 23-11-19 |
+| T | Frontend Implementation |  Adrià Casals | 23-11-19 |
 
 
 T: Task
