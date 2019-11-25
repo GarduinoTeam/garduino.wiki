@@ -37,8 +37,8 @@
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Technical Document: Requirements - Product backlog – Sprint backlog | Gerard Donaire & David Sarrat | 18-11-19 |
-| T | Webservice Implementation & Database | Roger Truchero & Joan Pau Castells | 23-11-19 |
-| T | Frontend Implementation |  Adrià Casals | 23-11-19 |
+| T | Webservice Implementation & Database | Roger Truchero & Joan Pau Castells | 26-11-19 |
+| T | Frontend Implementation |  Adrià Casals | 26-11-19 |
 
 
 # Daily Meeting: 11-11-2019
@@ -48,8 +48,8 @@
 |---|---|---|---|
 | T | Technical Document: : Requirements - Product backlog – Sprint backlog | Gerard Donaire & David Sarrat | 18-11-19 |
 | T | Pop Ups Android App | Gerard Donaire | 18-11-19 |
-| T | Webservice Implementation & Database |  Roger Truchero & Joan Pau Castells | 23-11-19 |
-| T | Frontend Implementation |  Adrià Casals | 23-11-19 |
+| T | Webservice Implementation & Database |  Roger Truchero & Joan Pau Castells | 26-11-19 |
+| T | Frontend Implementation |  Adrià Casals | 26-11-19 |
 
 
 # Daily Meeting: 12-11-2019
@@ -59,8 +59,8 @@
 |---|---|---|---|
 | T | Technical Document: Requirements - Product backlog – Sprint backlog | Gerard Donaire & David Sarrat | 18-11-19 |
 | T | Pop Ups Android App | Gerard Donaire | 18-11-19 |
-| T | Webservice & Database Implementation  | Roger Truchero & Joan Pau Castells | 23-11-19 |
-| T | Frontend Implementation |  Adrià Casals | 23-11-19 |
+| T | Webservice & Database Implementation  | Roger Truchero & Joan Pau Castells | 26-11-19 |
+| T | Frontend Implementation |  Adrià Casals | 26-11-19 |
 
 # Daily Meeting: 18-11-2019
 
@@ -68,8 +68,8 @@
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Technical Document: Main use cases & database model | Gerard Donaire & David Sarrat | 20-11-19 |
-| T | Webservice & Database Implementation  | Roger Truchero & Joan Pau Castells | 23-11-19 |
-| T | Frontend Implementation |  Adrià Casals | 23-11-19 |
+| T | Webservice & Database Implementation  | Roger Truchero & Joan Pau Castells | 26-11-19 |
+| T | Frontend Implementation |  Adrià Casals | 26-11-19 |
 
 # Daily Meeting: 19-11-2019
 
@@ -77,7 +77,7 @@
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Technical Document: Main use cases & database model | Gerard Donaire & David Sarrat | 20-11-19 |
-| T | Webservice & Database Implementation  | Roger Truchero & Joan Pau Castells | 23-11-19 |
+| T | Webservice & Database Implementation  | Roger Truchero & Joan Pau Castells | 26-11-19 |
 | T | Frontend Implementation |  Adrià Casals | 23-11-19 |
 
 # Daily Meeting: 20-11-2019
@@ -86,8 +86,17 @@
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Technical Document: Main use cases & database model | Gerard Donaire & David Sarrat | 20-11-19 |
-| T | Webservice & Database Implementation  | Roger Truchero & Joan Pau Castells | 23-11-19 |
-| T | Frontend Implementation |  Adrià Casals | 23-11-19 |
+| T | Webservice & Database Implementation  | Roger Truchero & Joan Pau Castells | 26-11-19 |
+| T | Frontend Implementation |  Adrià Casals | 26-11-19 |
+
+# Daily Meeting: 25-11-2019
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Technical Document: Presentation Document | Gerard Donaire & David Sarrat | 26-11-19 |
+| T | Webservice & Database Implementation  | Roger Truchero & Joan Pau Castells | 26-11-19 |
+| T | Frontend Implementation |  Adrià Casals | 26-11-19 |
 
 T: Task
 D: Decision
