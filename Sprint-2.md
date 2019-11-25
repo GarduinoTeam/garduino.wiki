@@ -95,7 +95,8 @@
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Technical Document: Presentation Document | Gerard Donaire & David Sarrat | 26-11-19 |
-| T | Webservice & Database Implementation  | Roger Truchero & Joan Pau Castells | 26-11-19 |
+| T | Api Backend Documentation  | Roger Truchero | 26-11-19 |
+| T | Webservice & Database Implementation  | Joan Pau Castells | 26-11-19 |
 | T | Frontend Implementation |  Adrià Casals | 26-11-19 |
 
 T: Task
