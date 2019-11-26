@@ -100,6 +100,16 @@
 | T | Webservice & Database Implementation  | Joan Pau Castells | 26-11-19 |
 | T | Frontend Implementation |  Adrià Casals | 26-11-19 |
 
+# Daily Meeting: 26-11-2019
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Technical Document: Presentation Document | Gerard Donaire & David Sarrat | 26-11-19 |
+| T | Api Backend Documentation  | Roger Truchero | 26-11-19 |
+| T | Webservice & Database Implementation  | Joan Pau Castells | 26-11-19 |
+| T | Frontend Implementation |  Adrià Casals | 26-11-19 |
+
 T: Task
 D: Decision
 I: Information
