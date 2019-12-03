@@ -164,7 +164,7 @@ I: Information
 
 | Team Member  | Issue Found  |  
 |---|---|
-| XXXXX  | Description of the identified issue in the team/management/development  |   
+| Team Developer  | We have to improve the order presentation |   
 | XXXXX |  Description of the identified issue in the team/management/development |  
 | XXXXX |  Description of the identified issue in the team/management/development |
 
