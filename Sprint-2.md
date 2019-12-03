@@ -181,7 +181,7 @@ I: Information
 | Assistant  | Role  |  
 |---|---|
 | Adrià Casals          |  Developer  |    
-| David Sarrat          |  Developer  |    
+|  Gerard Donaire       |  Developer  |    
 | Roger Truchero        |  Developer  |    
 | Joan Pau Castells     |  Developer  |    
-| Gerard Donaire        |  Scrum Master & Developer  | 
+| David Sarrat          |  Scrum Master & Developer  | 
