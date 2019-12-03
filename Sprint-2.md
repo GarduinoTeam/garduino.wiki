@@ -124,7 +124,7 @@ I: Information
 | Implement list, creation, modify and delete functions for conditions |  [No] |
 | Pop Ups Android  | [Yes] |
 | Software Installation  | [Yes] |
-| .metadata deleted and User, Condition, SensorType crud operations   [Yes] |
+| .metadata deleted and User, Condition, SensorType crud operations  | [Yes] |
 | Implement DataBase Class  | [Yes] |
 | Configure DataSource  | [Yes] |
 | Configure WildFly to JBOSS | [Yes] |
