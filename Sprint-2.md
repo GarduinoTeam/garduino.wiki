@@ -122,23 +122,23 @@ I: Information
 |---|---|
 | Pass Android screen to ListView timeCondition Rules  | [No] |
 | Implement list, creation, modify and delete functions for conditions |  [No] |
-| Pop Ups Android   [Yes] |
-| Software Installation   [Yes] |
+| Pop Ups Android  | [Yes] |
+| Software Installation  | [Yes] |
 | .metadata deleted and User, Condition, SensorType crud operations   [Yes] |
-| Implement DataBase Class   [Yes] |
-| Configure DataSource   [Yes] |
-| Configure WildFly to JBOSS   [Yes] |
-| Create DB schema and tables   [Yes] |
-| Create, modify, delete and list Admin users   [Yes] |
-| Create, modify, delete and list Admin devices   [Yes] |
-| Documentation Sprint2   [Yes] |
-| Arduino budget Analysis   [Yes] |
-| Prepare the slides and the presentation   [Yes] |
-| Create, modify, delete and list Admin Rules   [Yes] |
-| Define Operations Api Rest   [Yes] |
-| Api Rest Implementation   [Yes] |
-| Api documentation backend   [Yes] |
-| Frontend Screens and functionalities   [Yes] |
+| Implement DataBase Class  | [Yes] |
+| Configure DataSource  | [Yes] |
+| Configure WildFly to JBOSS | [Yes] |
+| Create DB schema and tables | [Yes] |
+| Create, modify, delete and list Admin users |  [Yes] |
+| Create, modify, delete and list Admin devices |  [Yes] |
+| Documentation Sprint2  | [Yes] |
+| Arduino budget Analysis  | [Yes] |
+| Prepare the slides and the presentation  | [Yes] |
+| Create, modify, delete and list Admin Rules  | [Yes] |
+| Define Operations Api Rest  | [Yes] |
+| Api Rest Implementation  | [Yes] |
+| Api documentation backend  | [Yes] |
+| Frontend Screens and functionalities  | [Yes] |
 
 
 ## Burn-down Graph
