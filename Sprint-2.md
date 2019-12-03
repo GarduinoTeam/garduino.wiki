@@ -164,8 +164,9 @@ I: Information
 
 | Team Member  | Issue Found  |  
 |---|---|
-| Team Developer  | We have to improve the order presentation |   
-| XXXXX |  Description of the identified issue in the team/management/development |  
+| Team Developer  | Improve the order presentation |   
+| Team Developer |  Prepare a device for the presentation |  
+| Team Developer |  Enter the brand in the presentatio |  
 | XXXXX |  Description of the identified issue in the team/management/development |
 
 ## Restrospective Actions
