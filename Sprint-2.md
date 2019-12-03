@@ -113,3 +113,75 @@
 T: Task
 D: Decision
 I: Information
+
+# Sprint Review Title (03-12-2019)
+
+## Work Scheduled/Performed
+
+| Action  | Completed  
+|---|---|
+| Pass Android screen to ListView timeCondition Rules  | [No] |
+| Implement list, creation, modify and delete functions for conditions |  [No] |
+| Pop Ups Android   [Yes] |
+| Software Installation   [Yes] |
+| .metadata deleted and User, Condition, SensorType crud operations   [Yes] |
+| Implement DataBase Class   [Yes] |
+| Configure DataSource   [Yes] |
+| Configure WildFly to JBOSS   [Yes] |
+| Create DB schema and tables   [Yes] |
+| Create, modify, delete and list Admin users   [Yes] |
+| Create, modify, delete and list Admin devices   [Yes] |
+| Documentation Sprint2   [Yes] |
+| Arduino budget Analysis   [Yes] |
+| Prepare the slides and the presentation   [Yes] |
+| Create, modify, delete and list Admin Rules   [Yes] |
+| Define Operations Api Rest   [Yes] |
+| Api Rest Implementation   [Yes] |
+| Api documentation backend   [Yes] |
+| Frontend Screens and functionalities   [Yes] |
+
+
+## Burn-down Graph
+
+![BurndownSprint1](https://github.com/GarduinoTeam/Garduino/blob/master/Documentation/Sprint2/figures/BurndownSprint2.PNG)
+
+## Brun-up (Velocity) Graph
+
+![VelocityTrackingSprint1](https://github.com/GarduinoTeam/Garduino/blob/master/Documentation/Sprint2/figures/VelocityTrackingSprint2.PNG)
+
+
+# Sprint Retrospective Title (03-12-2019)
+
+| Assistant  | Role  |  
+|---|---|
+| Adrià Casals          |  Developer  |    
+| David Sarrat          |  Developer  |    
+| Gerard Donaire        |  Scrum Master & Developer   |    
+| Joan Pau Castells     |  Developer  |    
+| Roger Truchero        |  Developer  | 
+
+## Retrospective Overview 
+
+| Team Member  | Issue Found  |  
+|---|---|
+| XXXXX  | Description of the identified issue in the team/management/development  |   
+| XXXXX |  Description of the identified issue in the team/management/development |  
+| XXXXX |  Description of the identified issue in the team/management/development |
+
+## Restrospective Actions
+
+| Action  | Description |  
+|---|---|
+| Action 1  | Description of the action to overcome the identified issues  |   
+| Action 2 |  Description of the action to overcome the identified issues  |  
+| Action 3 |  Description of the action to overcome the identified issues  |
+
+## Next Sprint Team Organization
+
+| Assistant  | Role  |  
+|---|---|
+| Adrià Casals          |  Developer  |    
+| David Sarrat          |  Developer  |    
+| Roger Truchero        |  Developer  |    
+| Joan Pau Castells     |  Developer  |    
+| Gerard Donaire        |  Scrum Master & Developer  | 
