@@ -169,6 +169,7 @@ I: Information
 | Development | Not all the use cases could be developed in time |
 | Development | Lack on knowledge on how to connect backend and frontend |
 | Development | Lack of an appealing design for the frontend |
+| Management | Not having the hardware pieces delivered |
 
 ## Restrospective Actions
 
@@ -179,6 +180,7 @@ I: Information
 | Development of the remaining use cases | Planification of the development of the remaining use cases in the scope of the future sprint|
 | Backend and frontend connection | Investigation and development of a solution in this regard |
 | Frontend design | Found an available online design template for the frontend part of the project |
+| Hardware delivery | Negotiated a solution with a specific budget for the order |
 
 ## Next Sprint Team Organization
 
