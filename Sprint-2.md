@@ -164,8 +164,10 @@ I: Information
 
 | Team Member  | Issue Found  |  
 |---|---|
-| Development Team | Differences in the backend and frontend versions |   
-| Development Team | Technical problems in the task of assigning issues in Zenhub |
+| Development | Differences in the backend and frontend versions |   
+| Development | Technical problems in the task of assigning issues in Zenhub |
+| Development | Not all the use cases could be developed in time |
+| Development | Lack on knowledge on how to connect backend and frontend |
 
 ## Restrospective Actions
 
@@ -173,6 +175,8 @@ I: Information
 |---|---|
 | Fixing the backend and frontend version differences | Properly setting up the appropriate working environments |   
 | Fixing the problems in the task assignations | Doing the assignation in Github issues instead |  
+| Development of the remaining use cases | Planification of the development of the remaining use cases in the scope of the future sprint|
+| Backend and frontend connection | Investigation and development of a solution in this regard |
 
 ## Next Sprint Team Organization
 
