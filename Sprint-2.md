@@ -164,18 +164,15 @@ I: Information
 
 | Team Member  | Issue Found  |  
 |---|---|
-| Team Developer  | Improve the order presentation |   
-| Team Developer |  Prepare a device for the presentation |  
-| Team Developer |  Enter the brand in the presentatio |  
-| XXXXX |  Description of the identified issue in the team/management/development |
+| Development Team | Differences in the backend and frontend versions |   
+| Development Team | Technical problems in the task of assigning issues in Zenhub |
 
 ## Restrospective Actions
 
 | Action  | Description |  
 |---|---|
-| Action 1  | Description of the action to overcome the identified issues  |   
-| Action 2 |  Description of the action to overcome the identified issues  |  
-| Action 3 |  Description of the action to overcome the identified issues  |
+| Fixing the backend and frontend version differences | Properly setting up the appropriate working environments |   
+| Fixing the problems in the task assignations | Doing the assignation in Github issues instead |  
 
 ## Next Sprint Team Organization
 
