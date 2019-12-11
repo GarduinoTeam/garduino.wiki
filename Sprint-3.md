@@ -1,5 +1,6 @@
 # Sprint planning
 ## Planning Methodology
+![](https://github.com/GarduinoTeam/Garduino/blob/master/Documentation/Sprint2/figures/Sprint2.png)
 ## Third Sprint Tasks
 - Read DHT11 sensor data from ESP8266 (NodeMCU)
 - Configure RPI system and libraries
