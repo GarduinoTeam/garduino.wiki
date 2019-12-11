@@ -21,6 +21,18 @@
 - Implement all slave functionalities 
 
 # Daily Meetings
+## Daily Meeting: 2-12-2019
+### Actions
+## Daily Meeting: 3-12-2019
+### Actions
+## Daily Meeting: 4-12-2019
+### Actions
+## Daily Meeting: 9-12-2019
+### Actions
+## Daily Meeting: 10-12-2019
+### Actions
+## Daily Meeting: 11-12-2019
+### Actions
 
 T: Task 
 D: Decision 
