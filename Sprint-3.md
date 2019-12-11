@@ -4,9 +4,9 @@
 
 # Daily Meetings
 
-T: Task
-D: Decision
-I: Information
+T: Task 
+D: Decision 
+I: Information 
 
 # Sprint Review Title (03-12-2019)
 
