@@ -1,6 +1,6 @@
 # Sprint planning
-* Planning Methodology:
-* Third Sprint Tasks:
+## Planning Methodology:
+## Third Sprint Tasks:
 - Read DHT11 sensor data from ESP8266 (NodeMCU)
 - Configure RPI system and libraries
 - Establish communication between ESP8266 and RPI
