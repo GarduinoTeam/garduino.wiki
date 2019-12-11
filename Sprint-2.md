@@ -145,12 +145,12 @@ I: Information
 
 ![BurndownSprint2](https://github.com/GarduinoTeam/Garduino/blob/master/Documentation/Sprint2/figures/BurndownSprint2.PNG)
 
-## Brun-up (Velocity) Graph
+## Burn-up (Velocity) Graph
 
 ![VelocityTrackingSprint2](https://github.com/GarduinoTeam/Garduino/blob/master/Documentation/Sprint2/figures/VelocityTrackingSprint2.PNG)
 
 
-# Sprint Retrospective Title (03-12-2019)
+# Sprint Retrospective (03-12-2019)
 
 | Assistant  | Role  |  
 |---|---|
