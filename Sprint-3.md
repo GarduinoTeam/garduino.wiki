@@ -26,7 +26,7 @@ T: Task
 D: Decision 
 I: Information 
 
-# Sprint Review Title (03-12-2019)
+# Sprint Review
 
 ## Work Scheduled/Performed
 
