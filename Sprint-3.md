@@ -105,3 +105,9 @@ I: Information
 
 ## Next Sprint Team Organization
 
+Pending tasks: 
+- Product backlog
+- Economic viability 
+- Web client
+- App android
+- Showcase hardware (lo que tengamos de momento)
