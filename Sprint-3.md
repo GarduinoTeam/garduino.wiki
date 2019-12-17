@@ -24,16 +24,66 @@
 # Daily Meetings
 ## Daily Meeting: 2-12-2019
 ### Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Economics | David | 18-12-19 |
+| T | Android  | Gerard | 18-12-19 |
+| T | Backend  | Joan Pau | 18-12-19 |
+| T | Frontend | Adrià | 18-12-19 |
+| T | AI improvements | Roger | 18-12-19 |
 ## Daily Meeting: 3-12-2019
 ### Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Economics | David | 18-12-19 |
+| T | Android  | Gerard | 18-12-19 |
+| T | Backend  | Joan Pau | 18-12-19 |
+| T | Frontend | Adrià | 18-12-19 |
+| T | AI improvements | Roger | 18-12-19 |
 ## Daily Meeting: 4-12-2019
 ### Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Documentation | David | 18-12-19 |
+| T | Android  | Gerard | 18-12-19 |
+| T | Backend  | Joan Pau | 18-12-19 |
+| T | Frontend | Adrià | 18-12-19 |
 ## Daily Meeting: 9-12-2019
 ### Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Android  | Adrià, Gerard & David (pair-programming) | 18-12-19 |
+| T | Backend  | Joan Pau | 18-12-19 |
+| T | Hardware | Roger | 18-12-19 |
 ## Daily Meeting: 10-12-2019
 ### Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Android  | Adrià, Gerard & David (pair-programming) | 18-12-19 |
+| T | Backend  | Joan Pau | 18-12-19 |
+| T | Hardware | Roger | 18-12-19 |
 ## Daily Meeting: 11-12-2019
 ### Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Documentation & economics | David | 18-12-19 |
+| T | Android  | Adrià, Gerard | 18-12-19 |
+| T | Backend  | Joan Pau | 18-12-19 |
+## Daily Meeting: 16-12-2019
+### Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Documentation, economics & slides | David | 18-12-19 |
+| T | Android  | Adrià, Gerard | 18-12-19 |
+| T | Backend  | Joan Pau | 18-12-19 |
+| T | Hardware | Roger | 18-12-19 |
+## Daily Meeting: 17-12-2019
+### Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Slides & documentation | David | 18-12-19 |
+| T | Android  | Adrià, Gerard | 18-12-19 |
+| T | Backend  | Joan Pau | 18-12-19 |
 
 T: Task 
 D: Decision 
