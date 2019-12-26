@@ -147,4 +147,4 @@ I: Information
 | Joan Pau Castells     |  Developer  |    
 | David Sarrat          |  Developer  | 
 
-The new scrum master is yet to decide.
+The new scrum master is yet to be decided.
