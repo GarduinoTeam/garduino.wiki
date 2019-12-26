@@ -94,7 +94,7 @@ I: Information
 ## Work Scheduled/Performed
 
 ## Burn-down Graph
-
+![](https://raw.githubusercontent.com/GarduinoTeam/Garduino/master/Documentation/Sprint3/sprint3%20retro.png)
 ## Burn-up (Velocity) Graph
 
 # Sprint Retrospective
