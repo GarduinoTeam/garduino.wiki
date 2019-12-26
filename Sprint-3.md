@@ -96,7 +96,7 @@ I: Information
 ## Burn-down Graph
 ![](https://raw.githubusercontent.com/GarduinoTeam/Garduino/master/Documentation/Sprint3/sprint3%20retro.png)
 ## Burn-up (Velocity) Graph
-
+![](https://raw.githubusercontent.com/GarduinoTeam/Garduino/master/Documentation/Sprint3/figures/velocity3.png)
 # Sprint Retrospective
 
 ## Retrospective Overview 
