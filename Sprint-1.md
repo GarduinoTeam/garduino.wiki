@@ -1,7 +1,8 @@
 # Sprint planning
 * Planning Methodology:
 * First sprint tasks:
-![](https://github.com/GarduinoTeam/Garduino/blob/master/Documentation/figures/backlog.png)
+![](https://github.com/GarduinoTeam/Garduino/blob/master/Documentation/Sprint1/figures/backlog.png)
+
 # Daily meetings
 
 # Daily Meeting: 14-10-2019
