@@ -2,7 +2,7 @@
 * Planning Methodology:
 * Second Sprint Tasks:
 
-![](https://github.com/GarduinoTeam/Garduino/blob/master/Documentation/Sprint2/figures/Sprint2.png)
+![](https://github.com/GarduinoTeam/Garduino/blob/master/Documentation/Sprint2/figures/backlog.png)
 
 # Daily Meetings
 
